@@ -162,6 +162,7 @@ function initCatalogue() {
     contenu.className = 'fiche-contenu fee-' + b.fee;
     contenu.textContent = '';
 
+    // --- Colonne de gauche : les photos ---
     var diapo = el('div', 'diaporama');
     var piste = el('div', 'diaporama-piste');
     piste.tabIndex = 0;
@@ -177,14 +178,45 @@ function initCatalogue() {
     diapo.appendChild(bouton('suiv', 'Photo suivante', '›'));
     diapo.appendChild(el('div', 'diaporama-points'));
 
+    // --- Colonne de droite : le texte ---
     var texte = el('div', 'fiche-texte');
     texte.appendChild(el('p', 'fiche-fee', fee.nom + ' · ' + type.nom));
     var titre = el('h3', '', b.nom);
     titre.id = 'fiche-titre';
     texte.appendChild(titre);
-    texte.appendChild(el('p', '', b.description));
-    if (b.matiere) texte.appendChild(el('p', 'fiche-matiere', 'Matière : ' + b.matiere));
-    texte.appendChild(el('p', 'fiche-matiere', 'Apprêts (fermoirs, anneaux, crochets) : acier inoxydable'));
+
+    // Les deux contenus
+    var histoire = el('div', 'fiche-histoire');
+    histoire.appendChild(el('p', '', b.description));
+
+    var details = el('div', 'fiche-details');
+    if (b.infos) details.appendChild(el('p', '', b.infos));
+    if (b.matiere) details.appendChild(el('p', 'fiche-matiere', 'Matière : ' + b.matiere));
+    details.hidden = true;
+
+    // Les deux boutons
+    var onglets = el('div', 'fiche-onglets');
+    var ongletHistoire = el('button', 'onglet', "L'histoire");
+    var ongletDetails = el('button', 'onglet', 'Les détails');
+    ongletHistoire.type = 'button';
+    ongletDetails.type = 'button';
+    onglets.appendChild(ongletHistoire);
+    onglets.appendChild(ongletDetails);
+
+    ongletHistoire.addEventListener('click', function () {
+      histoire.hidden = false;
+      details.hidden = true;
+    });
+    ongletDetails.addEventListener('click', function () {
+      histoire.hidden = true;
+      details.hidden = false;
+    });
+
+    if (b.infos || b.matiere) texte.appendChild(onglets);
+    texte.appendChild(histoire);
+    texte.appendChild(details);
+
+    // Prix, stock et achat : toujours visibles
     if (b.prix !== undefined) texte.appendChild(el('p', 'fiche-prix', formatPrix(b)));
     if (epuise(b)) texte.appendChild(el('p', 'fiche-epuise', 'Épuisé : cette pièce unique a trouvé preneur.'));
     if (b.lien && !epuise(b)) {
