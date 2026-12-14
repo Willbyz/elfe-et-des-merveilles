@@ -456,15 +456,12 @@ nav .sous-menu.double .colonne {
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  /* la dernière ligne reste centrée */
   gap: 20px;
 }
 
 .atelier-carte {
   --accent: #21492e;
-  /* couleur par défaut, écrasée par chaque fée */
   --accent-texte: #fff;
-  /* texte du lien au survol */
   flex: 1 1 220px;
   max-width: 240px;
   padding: 20px 18px 24px;
@@ -494,23 +491,11 @@ nav .sous-menu.double .colonne {
   text-transform: uppercase;
 }
 
-/* Logo : une seule image, recolorée par le masque */
 .fee-logo {
   display: block;
   width: 130px;
   height: 130px;
   margin: 0 auto;
-  background-color: var(--accent);
-  -webkit-mask: url("img/logo-fee.png") center / contain no-repeat;
-  mask: url("img/logo-fee.png") center / contain no-repeat;
-}
-
-/* Pyrélia, Sylvaë, Noctelya : logos propres, sans recoloration par le masque */
-.fee-pyrelia .fee-logo,
-.fee-sylvae .fee-logo,
-.fee-noctelya .fee-logo {
-  -webkit-mask: none;
-  mask: none;
 }
 
 .fee-pyrelia .fee-logo {
@@ -523,6 +508,14 @@ nav .sous-menu.double .colonne {
 
 .fee-noctelya .fee-logo {
   background: url("img/logo-noc.png") center / contain no-repeat;
+}
+
+.fee-azurine .fee-logo {
+  background: url("img/logo-azu.png") center / contain no-repeat;
+}
+
+.fee-aurelya .fee-logo {
+  background: url("img/logo-aur.png") center / contain no-repeat;
 }
 
 .atelier-lien {
@@ -544,18 +537,17 @@ nav .sous-menu.double .colonne {
   --accent: #b5412f;
 }
 
-.fee-azurine {
-  --accent: #3f7fb5;
+.fee-azurine  { 
+  --accent: #3767a2; 
 }
 
-.fee-sylvae {
-  --accent: #4c9a5a;
+.fee-sylvae   { 
+  --accent: #6a7f3f; 
 }
 
-.fee-aurelya {
-  --accent: #d9a521;
-  --accent-texte: #000;
-}
+.fee-aurelya  { 
+  --accent: 
+  #9c5f2a; }
 
 .fee-noctelya {
   --accent: #463a68;
