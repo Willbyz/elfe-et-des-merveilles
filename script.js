@@ -200,16 +200,22 @@ function initCatalogue() {
     var ongletDetails = el('button', 'onglet', 'Les détails');
     ongletHistoire.type = 'button';
     ongletDetails.type = 'button';
+    ongletHistoire.setAttribute('aria-pressed', 'true');
+    ongletDetails.setAttribute('aria-pressed', 'false');
     onglets.appendChild(ongletHistoire);
     onglets.appendChild(ongletDetails);
 
     ongletHistoire.addEventListener('click', function () {
       histoire.hidden = false;
       details.hidden = true;
+      ongletHistoire.setAttribute('aria-pressed', 'true');
+      ongletDetails.setAttribute('aria-pressed', 'false');
     });
     ongletDetails.addEventListener('click', function () {
       histoire.hidden = true;
       details.hidden = false;
+      ongletHistoire.setAttribute('aria-pressed', 'false');
+      ongletDetails.setAttribute('aria-pressed', 'true');
     });
 
     if (b.infos || b.matiere) texte.appendChild(onglets);
