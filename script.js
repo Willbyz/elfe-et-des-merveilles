@@ -191,7 +191,14 @@ function initCatalogue() {
 
     var details = el('div', 'fiche-details');
     if (b.infos) details.appendChild(el('p', '', b.infos));
-    if (b.matiere) details.appendChild(el('p', 'fiche-matiere', 'Matière : ' + b.matiere));
+    if (b.matiere) {
+    details.appendChild(el('p', 'fiche-matiere', 'Matières :'));
+    var liste = el('ul', 'fiche-matieres');
+    b.matiere.forEach(function (m) {
+    liste.appendChild(el('li', '', m));
+    });
+    details.appendChild(liste);
+  }
     details.hidden = true;
 
     // Les deux boutons

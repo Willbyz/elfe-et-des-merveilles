@@ -914,6 +914,17 @@ body:has(dialog[open]) {
   background: var(--accent, var(--bouton-fond));
 }
 
+.fiche-matiere {
+  margin: 0 0 4px;
+  font-weight: bold;
+}
+
+.fiche-matieres {
+  margin: 0 0 1rem;
+  padding-left: 1.5rem;
+  line-height: 1.6;
+}
+
 @media (max-width: 700px) {
   .fiche-contenu {
     flex-direction: column;
