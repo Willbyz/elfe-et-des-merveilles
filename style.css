@@ -532,7 +532,6 @@ nav .sous-menu.double .colonne {
   text-decoration: none;
 }
 
-/* Couleur de chaque fée */
 .fee-pyrelia {
   --accent: #b5412f;
 }
@@ -883,7 +882,28 @@ body:has(dialog[open]) {
   text-transform: uppercase;
 }
 
-/* pastille de la couleur de la fée */
+.fiche-onglets {
+  display: flex;
+  gap: 8px;
+  margin: 12px 0;
+  border-bottom: 2px solid var(--accent);
+}
+
+.onglet {
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px 8px 0 0;
+  background: transparent;
+  color: var(--texte);
+  font: inherit;
+  cursor: pointer;
+}
+
+.onglet[aria-pressed="true"] {
+  background: var(--accent);
+  color: #fff;
+}
+
 .fiche-fee::before {
   content: "";
   display: inline-block;
