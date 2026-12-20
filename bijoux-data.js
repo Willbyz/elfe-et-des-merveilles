@@ -823,7 +823,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés agrémentés de 2 perles craquelées violettes et 1 perle dorée",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["PYR-BO-03/PYR-BO-03E.webp", "PYR-BO-03/PYR-BO-03F.webp", "PYR-BO-03/PYR-BO-03G.webp", "PYR-BO-03/PYR-BO-03H.webp"],
+    photos: ["PYR-BO-03/PYR-BO-03G.webp", "PYR-BO-03/PYR-BO-03E.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -834,7 +834,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés agrémentés de 2 perles craquelées rouges et 1 perle dorée",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["PYR-BO-04/PYR-BO-04D.webp", "PYR-BO-04/PYR-BO-04E.webp", "PYR-BO-04/PYR-BO-04F.webp"],
+    photos: ["PYR-BO-04/PYR-BO-04F.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -845,7 +845,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés agrémentés d'une perle craquelée violette",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["PYR-BO-05/PYR-BO-05C.webp", "PYR-BO-05/PYR-BO-05D.webp"],
+    photos: ["PYR-BO-05/PYR-BO-05D.webp", "PYR-BO-05/PYR-BO-05C.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -856,7 +856,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés agrémentés de 2 perles rouges et 1 perle rose",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["PYR-BO-06/PYR-BO-06C.webp", "PYR-BO-06/PYR-BO-06D.webp", "PYR-BO-06/PYR-BO-06E.webp"],
+    photos: ["PYR-BO-06/PYR-BO-06E.webp", "PYR-BO-06/PYR-BO-06C.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -865,7 +865,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-07/PYR-BO-07A.webp", "PYR-BO-07/PYR-BO-07B.webp", "PYR-BO-07/PYR-BO-07C.webp", "PYR-BO-07/PYR-BO-07D.webp", "PYR-BO-07/PYR-BO-07E.webp"],
+    photos: ["PYR-BO-07/PYR-BO-07B.webp", "PYR-BO-07/PYR-BO-07D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -874,7 +874,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-08/PYR-BO-08A.webp", "PYR-BO-08/PYR-BO-08B.webp", "PYR-BO-08/PYR-BO-08C.webp", "PYR-BO-08/PYR-BO-08D.webp"],
+    photos: ["PYR-BO-08/PYR-BO-08C.webp", "PYR-BO-08/PYR-BO-08D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -883,7 +883,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-09/PYR-BO-09A.webp", "PYR-BO-09/PYR-BO-09B.webp", "PYR-BO-09/PYR-BO-09C.webp", "PYR-BO-09/PYR-BO-09D.webp"],
+    photos: ["PYR-BO-09/PYR-BO-09C.webp", "PYR-BO-09/PYR-BO-09D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -892,7 +892,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-10/PYR-BO-10A.webp", "PYR-BO-10/PYR-BO-10B.webp", "PYR-BO-10/PYR-BO-10C.webp", "PYR-BO-10/PYR-BO-10D.webp"],
+    photos: ["PYR-BO-10/PYR-BO-10C.webp", "PYR-BO-10/PYR-BO-10D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -901,7 +901,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-11/PYR-BO-11A.webp", "PYR-BO-11/PYR-BO-11B.webp", "PYR-BO-11/PYR-BO-11C.webp", "PYR-BO-11/PYR-BO-11D.webp"],
+    photos: ["PYR-BO-11/PYR-BO-11A.webp", "PYR-BO-11/PYR-BO-11D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -910,7 +910,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-12/PYR-BO-12A.webp", "PYR-BO-12/PYR-BO-12B.webp", "PYR-BO-12/PYR-BO-12C.webp", "PYR-BO-12/PYR-BO-12D.webp", "PYR-BO-12/PYR-BO-12E.webp"],
+    photos: ["PYR-BO-12/PYR-BO-12C.webp", "PYR-BO-12/PYR-BO-12D.webp", "PYR-BO-12/PYR-BO-12E.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -919,7 +919,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-13/PYR-BO-13A.webp", "PYR-BO-13/PYR-BO-13B.webp", "PYR-BO-13/PYR-BO-13C.webp", "PYR-BO-13/PYR-BO-13D.webp"],
+    photos: ["PYR-BO-13/PYR-BO-13B.webp", "PYR-BO-13/PYR-BO-13D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -928,7 +928,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-14/PYR-BO-14A.webp", "PYR-BO-14/PYR-BO-14B.webp", "PYR-BO-14/PYR-BO-14C.webp", "PYR-BO-14/PYR-BO-14D.webp"],
+    photos: ["PYR-BO-14/PYR-BO-14A.webp", "PYR-BO-14/PYR-BO-14D.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -937,7 +937,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["PYR-BO-15/PYR-BO-15A.webp", "PYR-BO-15/PYR-BO-15B.webp", "PYR-BO-15/PYR-BO-15C.webp", "PYR-BO-15/PYR-BO-15D.webp", "PYR-BO-15/PYR-BO-15E.webp"],
+    photos: ["PYR-BO-15/PYR-BO-15C.webp", "PYR-BO-15/PYR-BO-15E.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
