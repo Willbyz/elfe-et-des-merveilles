@@ -38,7 +38,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés agrémentés de 2 perles craquelées orange et 1 perle dorée",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["AUR-BO-01/AUR-BO-01C.webp", "AUR-BO-01/AUR-BO-01D.webp", "AUR-BO-01/AUR-BO-01E.webp"],
+    photos: ["AUR-BO-01/AUR-BO-01D.webp", "AUR-BO-01/AUR-BO-01E.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -49,7 +49,7 @@ var BIJOUX = [
     stock: 2,
     infos: "Crochet et pièce dorés",
     matiere: ["Acier inox (doré)"],
-    photos: ["AUR-BO-02/AUR-BO-02D.webp", "AUR-BO-02/AUR-BO-02E.webp", "AUR-BO-02/AUR-BO-02F.webp"],
+    photos: ["AUR-BO-02/AUR-BO-02D.webp", "AUR-BO-02/AUR-BO-02F.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -60,7 +60,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés",
     matiere: ["Acier inox (doré)"],
-    photos: ["AUR-BO-03/AUR-BO-03D.webp", "AUR-BO-03/AUR-BO-03E.webp", "AUR-BO-03/AUR-BO-03F.webp"],
+    photos: ["AUR-BO-03/AUR-BO-03E.webp", "AUR-BO-03/AUR-BO-03F.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -70,7 +70,7 @@ var BIJOUX = [
     prix: 12,
     stock: 1,
     matiere: ["Résine"],
-    photos: ["AUR-BO-04/AUR-BO-04C.webp", "AUR-BO-04/AUR-BO-04D.webp", "AUR-BO-04/AUR-BO-04E.webp"],
+    photos: ["AUR-BO-04/AUR-BO-04C.webp", "AUR-BO-04/AUR-BO-04E.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -80,7 +80,7 @@ var BIJOUX = [
     prix: 12,
     stock: 1,
     matiere: ["Résine"],
-    photos: ["AUR-BO-05/AUR-BO-05C.webp", "AUR-BO-05/AUR-BO-05D.webp", "AUR-BO-05/AUR-BO-05E.webp"],
+    photos: ["AUR-BO-05/AUR-BO-05C.webp", "AUR-BO-05/AUR-BO-05E.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -89,7 +89,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-06/AUR-BO-06D.webp", "AUR-BO-06/AUR-BO-06E.webp", "AUR-BO-06/AUR-BO-06F.webp", "AUR-BO-06/AUR-BO-06G.webp", "AUR-BO-06/AUR-BO-06H.webp"],
+    photos: ["AUR-BO-06/AUR-BO-06F.webp", "AUR-BO-06/AUR-BO-06G.webp", "AUR-BO-06/AUR-BO-06H.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -98,7 +98,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-07/AUR-BO-07C.webp", "AUR-BO-07/AUR-BO-07D.webp", "AUR-BO-07/AUR-BO-07E.webp", "AUR-BO-07/AUR-BO-07F.webp", "AUR-BO-07/AUR-BO-07G.webp"],
+    photos: ["AUR-BO-07/AUR-BO-07E.webp", "AUR-BO-07/AUR-BO-07F.webp", "AUR-BO-07/AUR-BO-07G.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -116,7 +116,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-09/AUR-BO-09C.webp", "AUR-BO-09/AUR-BO-09D.webp", "AUR-BO-09/AUR-BO-09E.webp", "AUR-BO-09/AUR-BO-09F.webp", "AUR-BO-09/AUR-BO-09G.webp"],
+    photos: ["AUR-BO-09/AUR-BO-09C.webp", "AUR-BO-09/AUR-BO-09F.webp", "AUR-BO-09/AUR-BO-09G.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -125,7 +125,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-10/AUR-BO-10C.webp", "AUR-BO-10/AUR-BO-10D.webp", "AUR-BO-10/AUR-BO-10E.webp", "AUR-BO-10/AUR-BO-10F.webp", "AUR-BO-10/AUR-BO-10G.webp"],
+    photos: ["AUR-BO-10/AUR-BO-10E.webp", "AUR-BO-10/AUR-BO-10G.webp", "AUR-BO-10/AUR-BO-10D.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -134,7 +134,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-11/AUR-BO-11B.webp", "AUR-BO-11/AUR-BO-11C.webp", "AUR-BO-11/AUR-BO-11D.webp", "AUR-BO-11/AUR-BO-11E.webp", "AUR-BO-11/AUR-BO-11F.webp", "AUR-BO-11/AUR-BO-11G.webp"],
+    photos: ["AUR-BO-11/AUR-BO-11D.webp", "AUR-BO-11/AUR-BO-11F.webp", "AUR-BO-11/AUR-BO-11G.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -143,7 +143,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-12/AUR-BO-12D.webp", "AUR-BO-12/AUR-BO-12E.webp", "AUR-BO-12/AUR-BO-12F.webp", "AUR-BO-12/AUR-BO-12G.webp", "AUR-BO-12/AUR-BO-12H.webp", "AUR-BO-12/AUR-BO-12I.webp", "AUR-BO-12/AUR-BO-12J.webp", "AUR-BO-12/AUR-BO-12K.webp", "AUR-BO-12/AUR-BO-12L.webp", "AUR-BO-12/AUR-BO-12M.webp"],
+    photos: ["AUR-BO-12/AUR-BO-12E.webp", "AUR-BO-12/AUR-BO-12I.webp", "AUR-BO-12/AUR-BO-12L.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
@@ -152,7 +152,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AUR-BO-13/AUR-BO-13D.webp", "AUR-BO-13/AUR-BO-13E.webp", "AUR-BO-13/AUR-BO-13F.webp", "AUR-BO-13/AUR-BO-13G.webp", "AUR-BO-13/AUR-BO-13H.webp"],
+    photos: ["AUR-BO-13/AUR-BO-13E.webp", "AUR-BO-13/AUR-BO-13F.webp", "AUR-BO-13/AUR-BO-13H.webp"],
     description: "Un bijou délicat et aérien aux nuances douces et célestes, inspiré par les brises légères et le souffle magique d'Aurélya."
   },
   {
