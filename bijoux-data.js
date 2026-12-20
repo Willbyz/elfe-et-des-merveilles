@@ -612,7 +612,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-02/NOC-BO-02C.webp", "NOC-BO-02/NOC-BO-02D.webp", "NOC-BO-02/NOC-BO-02E.webp", "NOC-BO-02/NOC-BO-02F.webp"],
+    photos: ["NOC-BO-02/NOC-BO-02E.webp", "NOC-BO-02/NOC-BO-02C.webp", "NOC-BO-02/NOC-BO-02F.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -621,7 +621,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-03/NOC-BO-03C.webp", "NOC-BO-03/NOC-BO-03D.webp", "NOC-BO-03/NOC-BO-03E.webp", "NOC-BO-03/NOC-BO-03F.webp"],
+    photos: ["NOC-BO-03/NOC-BO-03E.webp", "NOC-BO-03/NOC-BO-03C.webp", "NOC-BO-03/NOC-BO-03F.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -630,7 +630,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["NOC-BO-04/NOC-BO-04A.webp", "NOC-BO-04/NOC-BO-04B.webp", "NOC-BO-04/NOC-BO-04C.webp"],
+    photos: ["NOC-BO-04/NOC-BO-04A.webp", "NOC-BO-04/NOC-BO-04C.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -639,7 +639,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["NOC-BO-05/NOC-BO-05A.webp", "NOC-BO-05/NOC-BO-05B.webp", "NOC-BO-05/NOC-BO-05C.webp", "NOC-BO-05/NOC-BO-05D.webp", "NOC-BO-05/NOC-BO-05E.webp"],
+    photos: ["NOC-BO-05/NOC-BO-05C.webp", "NOC-BO-05/NOC-BO-05E.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -648,7 +648,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["NOC-BO-06/NOC-BO-06A.webp", "NOC-BO-06/NOC-BO-06B.webp", "NOC-BO-06/NOC-BO-06C.webp", "NOC-BO-06/NOC-BO-06D.webp"],
+    photos: ["NOC-BO-06/NOC-BO-06B.webp", "NOC-BO-06/NOC-BO-06D.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -657,7 +657,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["NOC-BO-07/NOC-BO-07A.webp", "NOC-BO-07/NOC-BO-07B.webp", "NOC-BO-07/NOC-BO-07C.webp", "NOC-BO-07/NOC-BO-07D.webp"],
+    photos: ["NOC-BO-07/NOC-BO-07B.webp", "NOC-BO-07/NOC-BO-07D.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -666,7 +666,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["NOC-BO-08/NOC-BO-08A.webp", "NOC-BO-08/NOC-BO-08B.webp", "NOC-BO-08/NOC-BO-08C.webp", "NOC-BO-08/NOC-BO-08D.webp"],
+    photos: ["NOC-BO-08/NOC-BO-08A.webp", "NOC-BO-08/NOC-BO-08D.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -675,7 +675,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-09/NOC-BO-09C.webp", "NOC-BO-09/NOC-BO-09D.webp", "NOC-BO-09/NOC-BO-09E.webp", "NOC-BO-09/NOC-BO-09F.webp", "NOC-BO-09/NOC-BO-09G.webp"],
+    photos: ["NOC-BO-09/NOC-BO-09F.webp", "NOC-BO-09/NOC-BO-09D.webp", "NOC-BO-09/NOC-BO-09E.webp", "NOC-BO-09/NOC-BO-09G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -684,7 +684,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-10/NOC-BO-10D.webp", "NOC-BO-10/NOC-BO-10E.webp", "NOC-BO-10/NOC-BO-10F.webp", "NOC-BO-10/NOC-BO-10G.webp"],
+    photos: ["NOC-BO-10/NOC-BO-10F.webp", "NOC-BO-10/NOC-BO-10D.webp", "NOC-BO-10/NOC-BO-10G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -693,7 +693,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-11/NOC-BO-11A.webp", "NOC-BO-11/NOC-BO-11B.webp", "NOC-BO-11/NOC-BO-11C.webp", "NOC-BO-11/NOC-BO-11D.webp", "NOC-BO-11/NOC-BO-11E.webp", "NOC-BO-11/NOC-BO-11F.webp", "NOC-BO-11/NOC-BO-11G.webp"],
+    photos: ["NOC-BO-11/NOC-BO-11E.webp", "NOC-BO-11/NOC-BO-11A.webp", "NOC-BO-11/NOC-BO-11D.webp", "NOC-BO-11/NOC-BO-11G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -702,7 +702,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-12/NOC-BO-12B.webp", "NOC-BO-12/NOC-BO-12C.webp", "NOC-BO-12/NOC-BO-12D.webp", "NOC-BO-12/NOC-BO-12E.webp", "NOC-BO-12/NOC-BO-12F.webp", "NOC-BO-12/NOC-BO-12G.webp", "NOC-BO-12/NOC-BO-12H.webp"],
+    photos: ["NOC-BO-12/NOC-BO-12D.webp", "NOC-BO-12/NOC-BO-12F.webp", "NOC-BO-12/NOC-BO-12G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -711,7 +711,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-13/NOC-BO-13C.webp", "NOC-BO-13/NOC-BO-13D.webp", "NOC-BO-13/NOC-BO-13E.webp", "NOC-BO-13/NOC-BO-13F.webp", "NOC-BO-13/NOC-BO-13G.webp"],
+    photos: ["NOC-BO-13/NOC-BO-13E.webp", "NOC-BO-13/NOC-BO-13D.webp", "NOC-BO-13/NOC-BO-13G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -720,7 +720,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-14/NOC-BO-14C.webp", "NOC-BO-14/NOC-BO-14D.webp", "NOC-BO-14/NOC-BO-14E.webp", "NOC-BO-14/NOC-BO-14F.webp", "NOC-BO-14/NOC-BO-14G.webp", "NOC-BO-14/NOC-BO-14H.webp"],
+    photos: ["NOC-BO-14/NOC-BO-14F.webp", "NOC-BO-14/NOC-BO-14D.webp", "NOC-BO-14/NOC-BO-14H.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -729,7 +729,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-15/NOC-BO-15C.webp", "NOC-BO-15/NOC-BO-15D.webp", "NOC-BO-15/NOC-BO-15E.webp", "NOC-BO-15/NOC-BO-15F.webp", "NOC-BO-15/NOC-BO-15G.webp", "NOC-BO-15/NOC-BO-15H.webp"],
+    photos: ["NOC-BO-15/NOC-BO-15F.webp", "NOC-BO-15/NOC-BO-15E.webp", "NOC-BO-15/NOC-BO-15H.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -738,7 +738,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-16/NOC-BO-16C.webp", "NOC-BO-16/NOC-BO-16D.webp", "NOC-BO-16/NOC-BO-16E.webp", "NOC-BO-16/NOC-BO-16F.webp", "NOC-BO-16/NOC-BO-16G.webp"],
+    photos: ["NOC-BO-16/NOC-BO-16F.webp", "NOC-BO-16/NOC-BO-16D.webp", "NOC-BO-16/NOC-BO-16G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -747,7 +747,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-17/NOC-BO-17C.webp", "NOC-BO-17/NOC-BO-17D.webp", "NOC-BO-17/NOC-BO-17E.webp", "NOC-BO-17/NOC-BO-17F.webp", "NOC-BO-17/NOC-BO-17G.webp"],
+    photos: ["NOC-BO-17/NOC-BO-17F.webp", "NOC-BO-17/NOC-BO-17D.webp", "NOC-BO-17/NOC-BO-17G.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -756,7 +756,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-18/NOC-BO-18D.webp", "NOC-BO-18/NOC-BO-18E.webp", "NOC-BO-18/NOC-BO-18F.webp", "NOC-BO-18/NOC-BO-18G.webp", "NOC-BO-18/NOC-BO-18H.webp", "NOC-BO-18/NOC-BO-18I.webp"],
+    photos: ["NOC-BO-18/NOC-BO-18H.webp", "NOC-BO-18/NOC-BO-18E.webp", "NOC-BO-18/NOC-BO-18I.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -765,7 +765,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-19/NOC-BO-19C.webp", "NOC-BO-19/NOC-BO-19D.webp", "NOC-BO-19/NOC-BO-19E.webp", "NOC-BO-19/NOC-BO-19F.webp"],
+    photos: ["NOC-BO-19/NOC-BO-19E.webp", "NOC-BO-19/NOC-BO-19C.webp", "NOC-BO-19/NOC-BO-19F.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -774,7 +774,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["NOC-BO-20/NOC-BO-20D.webp", "NOC-BO-20/NOC-BO-20E.webp", "NOC-BO-20/NOC-BO-20F.webp"],
+    photos: ["NOC-BO-20/NOC-BO-20D.webp", "NOC-BO-20/NOC-BO-20F.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
@@ -792,7 +792,7 @@ var BIJOUX = [
     type: 'colliers',
     prix: 29,
     stock: 1,
-    photos: ["NOC-COL-01/NOC-COL-01C.webp", "NOC-COL-01/NOC-COL-01D.webp", "NOC-COL-01/NOC-COL-01E.webp", "NOC-COL-01/NOC-COL-01F.webp"],
+    photos: ["NOC-COL-01/NOC-COL-01C.webp", "NOC-COL-01/NOC-COL-01E.webp", "NOC-COL-01/NOC-COL-01F.webp"],
     description: "Un bijou mystérieux et élégant aux tons sombres et argentés, capturant la magie des étoiles et la douceur des nuits de Noctelya."
   },
   {
