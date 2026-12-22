@@ -172,7 +172,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, bélière dorée incrustée de cristaux",
     matiere: ["Acier inox (doré)", "Pâte polymère"],
-    photos: ["AZU-BO-01/AZU-BO-01A.webp", "AZU-BO-01/AZU-BO-01B.webp", "AZU-BO-01/AZU-BO-01C.webp", "AZU-BO-01/AZU-BO-01D.webp", "AZU-BO-01/AZU-BO-01E.webp", "AZU-BO-01/AZU-BO-01F.webp", "AZU-BO-01/AZU-BO-01G.webp"],
+    photos: ["AZU-BO-01/AZU-BO-01E.webp", "AZU-BO-01/AZU-BO-01G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -183,7 +183,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, bélière dorée incrustée de cristaux",
     matiere: ["Acier inox (doré)", "Pâte polymère"],
-    photos: ["AZU-BO-02/AZU-BO-02A.webp", "AZU-BO-02/AZU-BO-02B.webp", "AZU-BO-02/AZU-BO-02C.webp", "AZU-BO-02/AZU-BO-02D.webp", "AZU-BO-02/AZU-BO-02E.webp", "AZU-BO-02/AZU-BO-02F.webp", "AZU-BO-02/AZU-BO-02G.webp"],
+    photos: ["AZU-BO-02/AZU-BO-02C.webp", "AZU-BO-02/AZU-BO-02G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -194,7 +194,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, bélière dorée incrustée de cristaux",
     matiere: ["Acier inox (doré)", "Pâte polymère"],
-    photos: ["AZU-BO-03/AZU-BO-03A.webp", "AZU-BO-03/AZU-BO-03B.webp", "AZU-BO-03/AZU-BO-03C.webp", "AZU-BO-03/AZU-BO-03D.webp", "AZU-BO-03/AZU-BO-03E.webp", "AZU-BO-03/AZU-BO-03F.webp", "AZU-BO-03/AZU-BO-03G.webp", "AZU-BO-03/AZU-BO-03H.webp", "AZU-BO-03/AZU-BO-03I.webp"],
+    photos: ["AZU-BO-03/AZU-BO-03A.webp", "AZU-BO-03/AZU-BO-03I.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -205,7 +205,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, avec 1 perle violette",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Perle acrylique"],
-    photos: ["AZU-BO-04/AZU-BO-04C.webp", "AZU-BO-04/AZU-BO-04D.webp", "AZU-BO-04/AZU-BO-04E.webp"],
+    photos: ["AZU-BO-04/AZU-BO-04C.webp", "AZU-BO-04/AZU-BO-04E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -216,7 +216,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et recouvert de résine, bélière et crochet argentés",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Résine"],
-    photos: ["AZU-BO-05/AZU-BO-05A.webp", "AZU-BO-05/AZU-BO-05B.webp", "AZU-BO-05/AZU-BO-05C.webp", "AZU-BO-05/AZU-BO-05D.webp", "AZU-BO-05/AZU-BO-05E.webp", "AZU-BO-05/AZU-BO-05F.webp", "AZU-BO-05/AZU-BO-05G.webp"],
+    photos: ["AZU-BO-05/AZU-BO-05E.webp", "AZU-BO-05/AZU-BO-05G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -238,7 +238,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et recouvert de résine, crochet argenté",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Résine"],
-    photos: ["AZU-BO-07/AZU-BO-07D.webp", "AZU-BO-07/AZU-BO-07E.webp", "AZU-BO-07/AZU-BO-07F.webp", "AZU-BO-07/AZU-BO-07G.webp"],
+    photos: ["AZU-BO-07/AZU-BO-07D.webp", "AZU-BO-07/AZU-BO-07F.webp", "AZU-BO-07/AZU-BO-07G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -249,7 +249,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Pièce ronde dorée agrémentée de 3 perles bleues et 1 perle blanche",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["AZU-BO-08/AZU-BO-08C.webp", "AZU-BO-08/AZU-BO-08D.webp", "AZU-BO-08/AZU-BO-08E.webp"],
+    photos: ["AZU-BO-08/AZU-BO-08C.webp", "AZU-BO-08/AZU-BO-08E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -279,7 +279,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-11/AZU-BO-11A.webp", "AZU-BO-11/AZU-BO-11B.webp", "AZU-BO-11/AZU-BO-11C.webp", "AZU-BO-11/AZU-BO-11D.webp"],
+    photos: ["AZU-BO-11/AZU-BO-11A.webp", "AZU-BO-11/AZU-BO-11C.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -297,7 +297,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-13/AZU-BO-13B.webp", "AZU-BO-13/AZU-BO-13C.webp", "AZU-BO-13/AZU-BO-13D.webp", "AZU-BO-13/AZU-BO-13E.webp", "AZU-BO-13/AZU-BO-13F.webp", "AZU-BO-13/AZU-BO-13G.webp"],
+    photos: ["AZU-BO-13/AZU-BO-13B.webp", "AZU-BO-13/AZU-BO-13F.webp", "AZU-BO-13/AZU-BO-13G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -306,7 +306,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-14/AZU-BO-14B.webp", "AZU-BO-14/AZU-BO-14C.webp", "AZU-BO-14/AZU-BO-14D.webp", "AZU-BO-14/AZU-BO-14E.webp", "AZU-BO-14/AZU-BO-14F.webp", "AZU-BO-14/AZU-BO-14G.webp", "AZU-BO-14/AZU-BO-14H.webp"],
+    photos: ["AZU-BO-14/AZU-BO-14B.webp", "AZU-BO-14/AZU-BO-14F.webp", "AZU-BO-14/AZU-BO-14H.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -315,7 +315,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-15/AZU-BO-15B.webp", "AZU-BO-15/AZU-BO-15C.webp", "AZU-BO-15/AZU-BO-15D.webp", "AZU-BO-15/AZU-BO-15E.webp", "AZU-BO-15/AZU-BO-15F.webp", "AZU-BO-15/AZU-BO-15G.webp", "AZU-BO-15/AZU-BO-15H.webp"],
+    photos: ["AZU-BO-15/AZU-BO-15B.webp", "AZU-BO-15/AZU-BO-15F.webp", "AZU-BO-15/AZU-BO-15H.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -324,7 +324,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-16/AZU-BO-16B.webp", "AZU-BO-16/AZU-BO-16C.webp", "AZU-BO-16/AZU-BO-16D.webp", "AZU-BO-16/AZU-BO-16E.webp", "AZU-BO-16/AZU-BO-16F.webp"],
+    photos: ["AZU-BO-16/AZU-BO-16B.webp", "AZU-BO-16/AZU-BO-16E.webp", "AZU-BO-16/AZU-BO-16F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -333,7 +333,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-17/AZU-BO-17B.webp", "AZU-BO-17/AZU-BO-17C.webp", "AZU-BO-17/AZU-BO-17D.webp", "AZU-BO-17/AZU-BO-17E.webp", "AZU-BO-17/AZU-BO-17F.webp"],
+    photos: ["AZU-BO-17/AZU-BO-17B.webp", "AZU-BO-17/AZU-BO-17E.webp", "AZU-BO-17/AZU-BO-17F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -342,7 +342,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-18/AZU-BO-18A.webp", "AZU-BO-18/AZU-BO-18B.webp", "AZU-BO-18/AZU-BO-18C.webp", "AZU-BO-18/AZU-BO-18I.webp", "AZU-BO-18/AZU-BO-18J.webp", "AZU-BO-18/AZU-BO-18K.webp", "AZU-BO-18/AZU-BO-18L.webp", "AZU-BO-18/AZU-BO-18M.webp"],
+    photos: ["AZU-BO-18/AZU-BO-18I.webp", "AZU-BO-18/AZU-BO-18B.webp", "AZU-BO-18/AZU-BO-18M.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -351,7 +351,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-19/AZU-BO-19B.webp", "AZU-BO-19/AZU-BO-19C.webp", "AZU-BO-19/AZU-BO-19D.webp", "AZU-BO-19/AZU-BO-19E.webp", "AZU-BO-19/AZU-BO-19F.webp"],
+    photos: ["AZU-BO-19/AZU-BO-19B.webp", "AZU-BO-19/AZU-BO-19F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -360,7 +360,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 24,
     stock: 1,
-    photos: ["AZU-BO-20/AZU-BO-20B.webp", "AZU-BO-20/AZU-BO-20C.webp", "AZU-BO-20/AZU-BO-20D.webp", "AZU-BO-20/AZU-BO-20E.webp", "AZU-BO-20/AZU-BO-20F.webp"],
+    photos: ["AZU-BO-20/AZU-BO-20B.webp", "AZU-BO-20/AZU-BO-20E.webp", "AZU-BO-20/AZU-BO-20F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -369,7 +369,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-21/AZU-BO-21D.webp", "AZU-BO-21/AZU-BO-21E.webp", "AZU-BO-21/AZU-BO-21F.webp"],
+    photos: ["AZU-BO-21/AZU-BO-21D.webp", "AZU-BO-21/AZU-BO-21F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -378,7 +378,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-22/AZU-BO-22A.webp", "AZU-BO-22/AZU-BO-22B.webp", "AZU-BO-22/AZU-BO-22C.webp", "AZU-BO-22/AZU-BO-22D.webp", "AZU-BO-22/AZU-BO-22E.webp", "AZU-BO-22/AZU-BO-22F.webp", "AZU-BO-22/AZU-BO-22G.webp"],
+    photos: ["AZU-BO-22/AZU-BO-22B.webp", "AZU-BO-22/AZU-BO-22G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -387,7 +387,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 0,
-    photos: ["AZU-BO-23/AZU-BO-23A.webp", "AZU-BO-23/AZU-BO-23B.webp", "AZU-BO-23/AZU-BO-23C.webp", "AZU-BO-23/AZU-BO-23D.webp", "AZU-BO-23/AZU-BO-23E.webp", "AZU-BO-23/AZU-BO-23F.webp"],
+    photos: ["AZU-BO-23/AZU-BO-23D.webp", "AZU-BO-23/AZU-BO-23F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -396,7 +396,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["AZU-BO-24/AZU-BO-24A.webp", "AZU-BO-24/AZU-BO-24C.webp", "AZU-BO-24/AZU-BO-24D.webp", "AZU-BO-24/AZU-BO-24E.webp", "AZU-BO-24/AZU-BO-24F.webp", "AZU-BO-24/AZU-BO-24G.webp", "AZU-BO-24/AZU-BO-24H.webp", "AZU-BO-24/AZU-BO-24I.webp"],
+    photos: ["AZU-BO-24/AZU-BO-24A.webp", "AZU-BO-24/AZU-BO-24F.webp", "AZU-BO-24/AZU-BO-24H.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -405,7 +405,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-25/AZU-BO-25B.webp", "AZU-BO-25/AZU-BO-25C.webp", "AZU-BO-25/AZU-BO-25D.webp", "AZU-BO-25/AZU-BO-25E.webp", "AZU-BO-25/AZU-BO-25F.webp"],
+    photos: ["AZU-BO-25/AZU-BO-25D.webp", "AZU-BO-25/AZU-BO-25E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -414,7 +414,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-26/AZU-BO-26C.webp", "AZU-BO-26/AZU-BO-26D.webp", "AZU-BO-26/AZU-BO-26E.webp"],
+    photos: ["AZU-BO-26/AZU-BO-26C.webp", "AZU-BO-26/AZU-BO-26E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -423,7 +423,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-27/AZU-BO-27C.webp", "AZU-BO-27/AZU-BO-27D.webp", "AZU-BO-27/AZU-BO-27E.webp"],
+    photos: ["AZU-BO-27/AZU-BO-27C.webp", "AZU-BO-27/AZU-BO-27E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -441,7 +441,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-29/AZU-BO-29C.webp", "AZU-BO-29/AZU-BO-29D.webp", "AZU-BO-29/AZU-BO-29E.webp"],
+    photos: ["AZU-BO-29/AZU-BO-29D.webp", "AZU-BO-29/AZU-BO-29E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -450,7 +450,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-30/AZU-BO-30C.webp", "AZU-BO-30/AZU-BO-30D.webp", "AZU-BO-30/AZU-BO-30E.webp"],
+    photos: ["AZU-BO-30/AZU-BO-30C.webp", "AZU-BO-30/AZU-BO-30E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -459,7 +459,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-31/AZU-BO-31C.webp", "AZU-BO-31/AZU-BO-31D.webp", "AZU-BO-31/AZU-BO-31E.webp"],
+    photos: ["AZU-BO-31/AZU-BO-31D.webp", "AZU-BO-31/AZU-BO-31E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -468,7 +468,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["AZU-BO-32/AZU-BO-32C.webp", "AZU-BO-32/AZU-BO-32D.webp", "AZU-BO-32/AZU-BO-32E.webp"],
+    photos: ["AZU-BO-32/AZU-BO-32C.webp", "AZU-BO-32/AZU-BO-32E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -479,7 +479,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, agrémenté d'une bélière argentée, de 2 brins de coton ciré violets et d'un ruban en organza violet, fermoir mousqueton et chaînette d'extension (collier 45 cm / chaînette 5 cm)",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Coton ciré", "Organza"],
-    photos: ["AZU-COL-01/AZU-COL-01A.webp", "AZU-COL-01/AZU-COL-01B.webp", "AZU-COL-01/AZU-COL-01C.webp", "AZU-COL-01/AZU-COL-01D.webp", "AZU-COL-01/AZU-COL-01E.webp", "AZU-COL-01/AZU-COL-01F.webp"],
+    photos: ["AZU-COL-01/AZU-COL-01B.webp", "AZU-COL-01/AZU-COL-01F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -490,7 +490,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, agrémenté d'une bélière argentée (feuille), chaîne argentée, fermoir mousqueton avec chaînette d'extension et breloque (collier 47 cm / chaînette 5 cm)",
     matiere: ["Acier inox (argenté)", "Pâte polymère"],
-    photos: ["AZU-COL-02/AZU-COL-02A.webp", "AZU-COL-02/AZU-COL-02B.webp", "AZU-COL-02/AZU-COL-02C.webp", "AZU-COL-02/AZU-COL-02D.webp", "AZU-COL-02/AZU-COL-02E.webp", "AZU-COL-02/AZU-COL-02F.webp"],
+    photos: ["AZU-COL-02/AZU-COL-02A.webp", "AZU-COL-02/AZU-COL-02F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -501,7 +501,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, agrémenté d'une perle transparente, d'une bélière argentée et de 3 brins de coton torsadé, fermoir mousqueton et chaînette d'extension (collier 43 cm / chaînette 5 cm)",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Coton torsadé", "Perle acrylique"],
-    photos: ["AZU-COL-03/AZU-COL-03A.webp", "AZU-COL-03/AZU-COL-03B.webp", "AZU-COL-03/AZU-COL-03C.webp", "AZU-COL-03/AZU-COL-03D.webp", "AZU-COL-03/AZU-COL-03E.webp"],
+    photos: ["AZU-COL-03/AZU-COL-03D.webp", "AZU-COL-03/AZU-COL-03E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -512,7 +512,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Poncé et poli à la main, agrémenté d'une perle transparente, d'une bélière argentée et de 3 brins de coton torsadé, fermoir mousqueton et chaînette d'extension (collier 43 cm / chaînette 4 cm)",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Coton torsadé", "Perle acrylique"],
-    photos: ["AZU-COL-04/AZU-COL-04A.webp", "AZU-COL-04/AZU-COL-04B.webp", "AZU-COL-04/AZU-COL-04C.webp", "AZU-COL-04/AZU-COL-04D.webp", "AZU-COL-04/AZU-COL-04E.webp", "AZU-COL-04/AZU-COL-04F.webp"],
+    photos: ["AZU-COL-04/AZU-COL-04E.webp", "AZU-COL-04/AZU-COL-04F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -523,7 +523,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Cabochon imitation labradorite poncé et poli à la main, monté sur un pendentif verni, fermoir mousqueton (collier 50 cm)",
     matiere: ["Métal (doré)", "Pâte polymère", "Vernis", "Coton ciré"],
-    photos: ["AZU-COL-05/AZU-COL-05A.webp", "AZU-COL-05/AZU-COL-05B.webp", "AZU-COL-05/AZU-COL-05C.webp", "AZU-COL-05/AZU-COL-05D.webp", "AZU-COL-05/AZU-COL-05E.webp", "AZU-COL-05/AZU-COL-05F.webp"],
+    photos: ["AZU-COL-05/AZU-COL-05B.webp", "AZU-COL-05/AZU-COL-05E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -534,7 +534,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Cabochon imitation labradorite poncé et poli à la main, monté sur un pendentif verni, fermoir mousqueton (collier 50 cm)",
     matiere: ["Métal (doré)", "Pâte polymère", "Vernis", "Coton ciré"],
-    photos: ["AZU-COL-06/AZU-COL-06A.webp", "AZU-COL-06/AZU-COL-06B.webp", "AZU-COL-06/AZU-COL-06C.webp", "AZU-COL-06/AZU-COL-06D.webp", "AZU-COL-06/AZU-COL-06E.webp", "AZU-COL-06/AZU-COL-06F.webp", "AZU-COL-06/AZU-COL-06G.webp"],
+    photos: ["AZU-COL-06/AZU-COL-06B.webp", "AZU-COL-06/AZU-COL-06F.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -545,7 +545,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Dos poncé et poli à la main, face résinée, bélière argentée, 4 brins de coton ciré et 1 ruban en organza violet, fermoir mousqueton et chaînette d'extension (collier 43 cm / chaînette 4 cm)",
     matiere: ["Métal (argenté)", "Pâte polymère", "Résine", "Acier inox (argenté)", "Coton ciré", "Organza"],
-    photos: ["AZU-COL-07/AZU-COL-07A.webp", "AZU-COL-07/AZU-COL-07B.webp", "AZU-COL-07/AZU-COL-07C.webp", "AZU-COL-07/AZU-COL-07D.webp", "AZU-COL-07/AZU-COL-07E.webp"],
+    photos: ["AZU-COL-07/AZU-COL-07B.webp", "AZU-COL-07/AZU-COL-07E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -556,7 +556,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Pendentif résiné agrémenté d'une perle violette, bélière argentée, 3 brins de coton torsadé, fermoir mousqueton et chaînette d'extension (collier 43 cm / chaînette 5 cm)",
     matiere: ["Acier inox (argenté)", "Pâte polymère", "Résine", "Perle acrylique", "Coton torsadé"],
-    photos: ["AZU-COL-08/AZU-COL-08A.webp", "AZU-COL-08/AZU-COL-08B.webp", "AZU-COL-08/AZU-COL-08C.webp", "AZU-COL-08/AZU-COL-08D.webp", "AZU-COL-08/AZU-COL-08E.webp"],
+    photos: ["AZU-COL-08/AZU-COL-08B.webp", "AZU-COL-08/AZU-COL-08E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -565,7 +565,7 @@ var BIJOUX = [
     type: 'colliers',
     prix: 29,
     stock: 1,
-    photos: ["AZU-COL-09/AZU-COL-09A.webp", "AZU-COL-09/AZU-COL-09D.webp", "AZU-COL-09/AZU-COL-09E.webp", "AZU-COL-09/AZU-COL-09F.webp", "AZU-COL-09/AZU-COL-09G.webp", "AZU-COL-09/AZU-COL-09H.webp"],
+    photos: ["AZU-COL-09/AZU-COL-09A.webp", "AZU-COL-09/AZU-COL-09F.webp", "AZU-COL-09/AZU-COL-09G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -574,7 +574,7 @@ var BIJOUX = [
     type: 'colliers',
     prix: 29,
     stock: 1,
-    photos: ["AZU-COL-10/AZU-COL-10C.webp", "AZU-COL-10/AZU-COL-10D.webp", "AZU-COL-10/AZU-COL-10E.webp", "AZU-COL-10/AZU-COL-10F.webp", "AZU-COL-10/AZU-COL-10G.webp"],
+    photos: ["AZU-COL-10/AZU-COL-10D.webp", "AZU-COL-10/AZU-COL-10E.webp", "AZU-COL-10/AZU-COL-10G.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -583,7 +583,7 @@ var BIJOUX = [
     type: 'colliers',
     prix: 29,
     stock: 1,
-    photos: ["AZU-COL-11/AZU-COL-11C.webp", "AZU-COL-11/AZU-COL-11D.webp", "AZU-COL-11/AZU-COL-11E.webp"],
+    photos: ["AZU-COL-11/AZU-COL-11C.webp", "AZU-COL-11/AZU-COL-11E.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -592,7 +592,7 @@ var BIJOUX = [
     type: 'marque-pages',
     prix: 12,
     stock: 1,
-    photos: ["AZU-MP-01/AZU-MP-01A.webp", "AZU-MP-01/AZU-MP-01B.webp", "AZU-MP-01/AZU-MP-01C.webp"],
+    photos: ["AZU-MP-01/AZU-MP-01A.webp", "AZU-MP-01/AZU-MP-01B.webp"],
     description: "Création fluide et lumineuse aux reflets bleus et violets, évoquant la pureté des sources, des lacs glacés et des vagues féériques d'Azurine."
   },
   {
@@ -946,7 +946,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-16/PYR-BO-16B.webp", "PYR-BO-16/PYR-BO-16C.webp", "PYR-BO-16/PYR-BO-16D.webp", "PYR-BO-16/PYR-BO-16E.webp", "PYR-BO-16/PYR-BO-16F.webp", "PYR-BO-16/PYR-BO-16G.webp", "PYR-BO-16/PYR-BO-16H.webp"],
+    photos: ["PYR-BO-16/PYR-BO-16D.webp", "PYR-BO-16/PYR-BO-16F.webp", "PYR-BO-16/PYR-BO-16H.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -955,7 +955,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-17/PYR-BO-17B.webp", "PYR-BO-17/PYR-BO-17C.webp", "PYR-BO-17/PYR-BO-17D.webp", "PYR-BO-17/PYR-BO-17E.webp", "PYR-BO-17/PYR-BO-17F.webp", "PYR-BO-17/PYR-BO-17G.webp", "PYR-BO-17/PYR-BO-17H.webp"],
+    photos: ["PYR-BO-17/PYR-BO-17B.webp", "PYR-BO-17/PYR-BO-17F.webp", "PYR-BO-17/PYR-BO-17H.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -964,7 +964,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-18/PYR-BO-18B.webp", "PYR-BO-18/PYR-BO-18C.webp", "PYR-BO-18/PYR-BO-18D.webp", "PYR-BO-18/PYR-BO-18E.webp"],
+    photos: ["PYR-BO-18/PYR-BO-18D.webp", "PYR-BO-18/PYR-BO-18E.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -973,7 +973,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-19/PYR-BO-19B.webp", "PYR-BO-19/PYR-BO-19C.webp", "PYR-BO-19/PYR-BO-19D.webp", "PYR-BO-19/PYR-BO-19E.webp", "PYR-BO-19/PYR-BO-19F.webp", "PYR-BO-19/PYR-BO-19G.webp"],
+    photos: ["PYR-BO-19/PYR-BO-19B.webp", "PYR-BO-19/PYR-BO-19E.webp", "PYR-BO-19/PYR-BO-19G.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -982,7 +982,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-20/PYR-BO-20B.webp", "PYR-BO-20/PYR-BO-20C.webp", "PYR-BO-20/PYR-BO-20D.webp", "PYR-BO-20/PYR-BO-20E.webp", "PYR-BO-20/PYR-BO-20F.webp"],
+    photos: ["PYR-BO-20/PYR-BO-20C.webp", "PYR-BO-20/PYR-BO-20E.webp", "PYR-BO-20/PYR-BO-20F.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -991,7 +991,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-21/PYR-BO-21B.webp", "PYR-BO-21/PYR-BO-21C.webp", "PYR-BO-21/PYR-BO-21D.webp", "PYR-BO-21/PYR-BO-21E.webp", "PYR-BO-21/PYR-BO-21F.webp", "PYR-BO-21/PYR-BO-21G.webp"],
+    photos: ["PYR-BO-21/PYR-BO-21B.webp", "PYR-BO-21/PYR-BO-21F.webp", "PYR-BO-21/PYR-BO-21G.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1000,7 +1000,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-22/PYR-BO-22C.webp", "PYR-BO-22/PYR-BO-22D.webp", "PYR-BO-22/PYR-BO-22E.webp", "PYR-BO-22/PYR-BO-22F.webp", "PYR-BO-22/PYR-BO-22G.webp", "PYR-BO-22/PYR-BO-22H.webp"],
+    photos: ["PYR-BO-22/PYR-BO-22C.webp", "PYR-BO-22/PYR-BO-22F.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1009,7 +1009,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-23/PYR-BO-23D.webp", "PYR-BO-23/PYR-BO-23E.webp", "PYR-BO-23/PYR-BO-23F.webp"],
+    photos: ["PYR-BO-23/PYR-BO-23D.webp", "PYR-BO-23/PYR-BO-23F.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1018,7 +1018,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-24/PYR-BO-24D.webp", "PYR-BO-24/PYR-BO-24E.webp", "PYR-BO-24/PYR-BO-24F.webp", "PYR-BO-24/PYR-BO-24G.webp"],
+    photos: ["PYR-BO-24/PYR-BO-24D.webp", "PYR-BO-24/PYR-BO-24G.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1027,7 +1027,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-25/PYR-BO-25D.webp", "PYR-BO-25/PYR-BO-25E.webp", "PYR-BO-25/PYR-BO-25F.webp"],
+    photos: ["PYR-BO-25/PYR-BO-25D.webp", "PYR-BO-25/PYR-BO-25F.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1036,7 +1036,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-26/PYR-BO-26C.webp", "PYR-BO-26/PYR-BO-26D.webp", "PYR-BO-26/PYR-BO-26E.webp"],
+    photos: ["PYR-BO-26/PYR-BO-26D.webp", "PYR-BO-26/PYR-BO-26E.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1045,7 +1045,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-27/PYR-BO-27C.webp", "PYR-BO-27/PYR-BO-27D.webp", "PYR-BO-27/PYR-BO-27E.webp", "PYR-BO-27/PYR-BO-27F.webp"],
+    photos: ["PYR-BO-27/PYR-BO-27C.webp", "PYR-BO-27/PYR-BO-27D.webp", "PYR-BO-27/PYR-BO-27E.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1054,7 +1054,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["PYR-BO-28/PYR-BO-28C.webp", "PYR-BO-28/PYR-BO-28D.webp", "PYR-BO-28/PYR-BO-28E.webp", "PYR-BO-28/PYR-BO-28F.webp", "PYR-BO-28/PYR-BO-28G.webp"],
+    photos: ["PYR-BO-28/PYR-BO-28C.webp", "PYR-BO-28/PYR-BO-28E.webp", "PYR-BO-28/PYR-BO-28G.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1063,7 +1063,7 @@ var BIJOUX = [
     type: 'colliers',
     prix: 29,
     stock: 1,
-    photos: ["PYR-COL-01/PYR-COL-01A.webp", "PYR-COL-01/PYR-COL-01B.webp", "PYR-COL-01/PYR-COL-01C.webp", "PYR-COL-01/PYR-COL-01D.webp", "PYR-COL-01/PYR-COL-01E.webp", "PYR-COL-01/PYR-COL-01F.webp", "PYR-COL-01/PYR-COL-01G.webp", "PYR-COL-01/PYR-COL-01H.webp"],
+    photos: ["PYR-COL-01/PYR-COL-01E.webp", "PYR-COL-01/PYR-COL-01G.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1072,7 +1072,7 @@ var BIJOUX = [
     type: 'porte-cles',
     prix: 9,
     stock: 1,
-    photos: ["PYR-PC-01/PYR-PC-01A.webp", "PYR-PC-01/PYR-PC-01B.webp", "PYR-PC-01/PYR-PC-01C.webp"],
+    photos: ["PYR-PC-01/PYR-PC-01A.webp", "PYR-PC-01/PYR-PC-01C.webp"],
     description: "Une pièce flamboyante et chaleureuse aux couleurs d'ambre, d'or et de feu, imprégnée de l'énergie étincelante de Pyrélia."
   },
   {
@@ -1083,7 +1083,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce dorés agrémentés de 2 perles craquelées vertes et 1 perle dorée",
     matiere: ["Acier inox (doré)", "Perle acrylique"],
-    photos: ["SYL-BO-01/SYL-BO-01D.webp", "SYL-BO-01/SYL-BO-01E.webp", "SYL-BO-01/SYL-BO-01F.webp", "SYL-BO-01/SYL-BO-01G.webp"],
+    photos: ["SYL-BO-01/SYL-BO-01F.webp", "SYL-BO-01/SYL-BO-01G.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1094,7 +1094,7 @@ var BIJOUX = [
     stock: 1,
     infos: "Crochet et pièce argentés agrémentés de 2 perles craquelées vertes et 1 perle argentée",
     matiere: ["Acier inox (argenté)", "Perle acrylique"],
-    photos: ["SYL-BO-02/SYL-BO-02E.webp", "SYL-BO-02/SYL-BO-02F.webp", "SYL-BO-02/SYL-BO-02G.webp"],
+    photos: ["SYL-BO-02/SYL-BO-02F.webp", "SYL-BO-02/SYL-BO-02G.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1103,7 +1103,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["SYL-BO-03/SYL-BO-03A.webp", "SYL-BO-03/SYL-BO-03B.webp", "SYL-BO-03/SYL-BO-03C.webp", "SYL-BO-03/SYL-BO-03D.webp"],
+    photos: ["SYL-BO-03/SYL-BO-03A.webp", "SYL-BO-03/SYL-BO-03D.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1112,7 +1112,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["SYL-BO-04/SYL-BO-04A.webp", "SYL-BO-04/SYL-BO-04B.webp", "SYL-BO-04/SYL-BO-04C.webp", "SYL-BO-04/SYL-BO-04D.webp"],
+    photos: ["SYL-BO-04/SYL-BO-04A.webp", "SYL-BO-04/SYL-BO-04D.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1121,7 +1121,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 19,
     stock: 1,
-    photos: ["SYL-BO-05/SYL-BO-05A.webp", "SYL-BO-05/SYL-BO-05B.webp", "SYL-BO-05/SYL-BO-05C.webp", "SYL-BO-05/SYL-BO-05D.webp", "SYL-BO-05/SYL-BO-05E.webp"],
+    photos: ["SYL-BO-05/SYL-BO-05A.webp", "SYL-BO-05/SYL-BO-05E.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1130,7 +1130,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["SYL-BO-06/SYL-BO-06C.webp", "SYL-BO-06/SYL-BO-06D.webp", "SYL-BO-06/SYL-BO-06E.webp", "SYL-BO-06/SYL-BO-06F.webp", "SYL-BO-06/SYL-BO-06G.webp", "SYL-BO-06/SYL-BO-06H.webp"],
+    photos: ["SYL-BO-06/SYL-BO-06C.webp", "SYL-BO-06/SYL-BO-06D.webp", "SYL-BO-06/SYL-BO-06E.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1139,7 +1139,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["SYL-BO-07/SYL-BO-07A.webp", "SYL-BO-07/SYL-BO-07D.webp", "SYL-BO-07/SYL-BO-07E.webp", "SYL-BO-07/SYL-BO-07F.webp", "SYL-BO-07/SYL-BO-07G.webp", "SYL-BO-07/SYL-BO-07H.webp"],
+    photos: ["SYL-BO-07/SYL-BO-07A.webp", "SYL-BO-07/SYL-BO-07E.webp", "SYL-BO-07/SYL-BO-07F.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1148,7 +1148,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["SYL-BO-08/SYL-BO-08C.webp", "SYL-BO-08/SYL-BO-08D.webp", "SYL-BO-08/SYL-BO-08E.webp", "SYL-BO-08/SYL-BO-08F.webp"],
+    photos: ["SYL-BO-08/SYL-BO-08C.webp", "SYL-BO-08/SYL-BO-08D.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1157,7 +1157,7 @@ var BIJOUX = [
     type: 'boucles',
     prix: 15,
     stock: 1,
-    photos: ["SYL-BO-09/SYL-BO-09C.webp", "SYL-BO-09/SYL-BO-09D.webp", "SYL-BO-09/SYL-BO-09E.webp", "SYL-BO-09/SYL-BO-09F.webp", "SYL-BO-09/SYL-BO-09G.webp"],
+    photos: ["SYL-BO-09/SYL-BO-09C.webp", "SYL-BO-09/SYL-BO-09D.webp", "SYL-BO-09/SYL-BO-09E.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1212,7 +1212,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-15/SYL-BO-15A.webp", "SYL-BO-15/SYL-BO-15B.webp", "SYL-BO-15/SYL-BO-15C.webp", "SYL-BO-15/SYL-BO-15D.webp", "SYL-BO-15/SYL-BO-15E.webp", "SYL-BO-15/SYL-BO-15F.webp", "SYL-BO-15/SYL-BO-15G.webp", "SYL-BO-15/SYL-BO-15H.webp", "SYL-BO-15/SYL-BO-15I.webp", "SYL-BO-15/SYL-BO-15L.webp", "SYL-BO-15/SYL-BO-15M.webp", "SYL-BO-15/SYL-BO-15N.webp", "SYL-BO-15/SYL-BO-15O.webp", "SYL-BO-15/SYL-BO-15P.webp"],
+    photos: ["SYL-BO-15/SYL-BO-15M.webp", "SYL-BO-15/SYL-BO-15N.webp", "SYL-BO-15/SYL-BO-15O.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1222,7 +1222,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-16/SYL-BO-16A.webp", "SYL-BO-16/SYL-BO-16B.webp", "SYL-BO-16/SYL-BO-16C.webp", "SYL-BO-16/SYL-BO-16D.webp", "SYL-BO-16/SYL-BO-16E.webp", "SYL-BO-16/SYL-BO-16F.webp", "SYL-BO-16/SYL-BO-16G.webp", "SYL-BO-16/SYL-BO-16H.webp", "SYL-BO-16/SYL-BO-16I.webp", "SYL-BO-16/SYL-BO-16J.webp", "SYL-BO-16/SYL-BO-16K.webp", "SYL-BO-16/SYL-BO-16M.webp", "SYL-BO-16/SYL-BO-16N.webp", "SYL-BO-16/SYL-BO-16O.webp", "SYL-BO-16/SYL-BO-16P.webp"],
+    photos: ["SYL-BO-16/SYL-BO-16B.webp", "SYL-BO-16/SYL-BO-16I.webp", "SYL-BO-16/SYL-BO-16J.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1232,7 +1232,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-17/SYL-BO-17A.webp", "SYL-BO-17/SYL-BO-17B.webp", "SYL-BO-17/SYL-BO-17C.webp", "SYL-BO-17/SYL-BO-17D.webp", "SYL-BO-17/SYL-BO-17E.webp", "SYL-BO-17/SYL-BO-17F.webp", "SYL-BO-17/SYL-BO-17G.webp", "SYL-BO-17/SYL-BO-17H.webp", "SYL-BO-17/SYL-BO-17I.webp", "SYL-BO-17/SYL-BO-17J.webp", "SYL-BO-17/SYL-BO-17K.webp", "SYL-BO-17/SYL-BO-17L.webp", "SYL-BO-17/SYL-BO-17M.webp", "SYL-BO-17/SYL-BO-17N.webp", "SYL-BO-17/SYL-BO-17O.webp", "SYL-BO-17/SYL-BO-17P.webp"],
+    photos: ["SYL-BO-17/SYL-BO-17M.webp", "SYL-BO-17/SYL-BO-17I.webp", "SYL-BO-17/SYL-BO-17J.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1242,7 +1242,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-18/SYL-BO-18A.webp", "SYL-BO-18/SYL-BO-18B.webp", "SYL-BO-18/SYL-BO-18C.webp", "SYL-BO-18/SYL-BO-18D.webp", "SYL-BO-18/SYL-BO-18E.webp", "SYL-BO-18/SYL-BO-18F.webp", "SYL-BO-18/SYL-BO-18G.webp", "SYL-BO-18/SYL-BO-18H.webp", "SYL-BO-18/SYL-BO-18J.webp", "SYL-BO-18/SYL-BO-18K.webp", "SYL-BO-18/SYL-BO-18L.webp"],
+    photos: ["SYL-BO-18/SYL-BO-18K.webp", "SYL-BO-18/SYL-BO-18L.webp", "SYL-BO-18/SYL-BO-18H.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1252,7 +1252,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-19/SYL-BO-19A.webp", "SYL-BO-19/SYL-BO-19B.webp", "SYL-BO-19/SYL-BO-19C.webp", "SYL-BO-19/SYL-BO-19D.webp", "SYL-BO-19/SYL-BO-19E.webp", "SYL-BO-19/SYL-BO-19F.webp", "SYL-BO-19/SYL-BO-19G.webp", "SYL-BO-19/SYL-BO-19H.webp", "SYL-BO-19/SYL-BO-19I.webp", "SYL-BO-19/SYL-BO-19K.webp", "SYL-BO-19/SYL-BO-19L.webp", "SYL-BO-19/SYL-BO-19M.webp"],
+    photos: ["SYL-BO-19/SYL-BO-19D.webp", "SYL-BO-19/SYL-BO-19G.webp", "SYL-BO-19/SYL-BO-19M.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1262,7 +1262,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-20/SYL-BO-20A.webp", "SYL-BO-20/SYL-BO-20B.webp", "SYL-BO-20/SYL-BO-20C.webp", "SYL-BO-20/SYL-BO-20D.webp", "SYL-BO-20/SYL-BO-20E.webp", "SYL-BO-20/SYL-BO-20F.webp", "SYL-BO-20/SYL-BO-20G.webp", "SYL-BO-20/SYL-BO-20H.webp", "SYL-BO-20/SYL-BO-20I.webp", "SYL-BO-20/SYL-BO-20L.webp", "SYL-BO-20/SYL-BO-20M.webp", "SYL-BO-20/SYL-BO-20N.webp", "SYL-BO-20/SYL-BO-20O.webp"],
+    photos: ["SYL-BO-20/SYL-BO-20A.webp", "SYL-BO-20/SYL-BO-20N.webp", "SYL-BO-20/SYL-BO-20E.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1272,7 +1272,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-21/SYL-BO-21A.webp", "SYL-BO-21/SYL-BO-21B.webp", "SYL-BO-21/SYL-BO-21C.webp", "SYL-BO-21/SYL-BO-21D.webp", "SYL-BO-21/SYL-BO-21E.webp", "SYL-BO-21/SYL-BO-21F.webp", "SYL-BO-21/SYL-BO-21G.webp", "SYL-BO-21/SYL-BO-21H.webp", "SYL-BO-21/SYL-BO-21I.webp", "SYL-BO-21/SYL-BO-21J.webp", "SYL-BO-21/SYL-BO-21K.webp", "SYL-BO-21/SYL-BO-21L.webp", "SYL-BO-21/SYL-BO-21N.webp", "SYL-BO-21/SYL-BO-21O.webp", "SYL-BO-21/SYL-BO-21P.webp", "SYL-BO-21/SYL-BO-21Q.webp"],
+    photos: ["SYL-BO-21/SYL-BO-21C.webp", "SYL-BO-21/SYL-BO-21I.webp", "SYL-BO-21/SYL-BO-21K.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1282,7 +1282,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-22/SYL-BO-22A.webp", "SYL-BO-22/SYL-BO-22B.webp", "SYL-BO-22/SYL-BO-22C.webp", "SYL-BO-22/SYL-BO-22D.webp", "SYL-BO-22/SYL-BO-22E.webp", "SYL-BO-22/SYL-BO-22F.webp", "SYL-BO-22/SYL-BO-22G.webp", "SYL-BO-22/SYL-BO-22H.webp", "SYL-BO-22/SYL-BO-22I.webp", "SYL-BO-22/SYL-BO-22K.webp", "SYL-BO-22/SYL-BO-22L.webp", "SYL-BO-22/SYL-BO-22M.webp", "SYL-BO-22/SYL-BO-22N.webp", "SYL-BO-22/SYL-BO-22O.webp"],
+    photos: ["SYL-BO-22/SYL-BO-22K.webp", "SYL-BO-22/SYL-BO-22G.webp", "SYL-BO-22/SYL-BO-22I.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1292,7 +1292,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-23/SYL-BO-23A.webp", "SYL-BO-23/SYL-BO-23B.webp", "SYL-BO-23/SYL-BO-23C.webp", "SYL-BO-23/SYL-BO-23D.webp", "SYL-BO-23/SYL-BO-23E.webp", "SYL-BO-23/SYL-BO-23F.webp", "SYL-BO-23/SYL-BO-23G.webp", "SYL-BO-23/SYL-BO-23H.webp", "SYL-BO-23/SYL-BO-23I.webp", "SYL-BO-23/SYL-BO-23K.webp", "SYL-BO-23/SYL-BO-23L.webp", "SYL-BO-23/SYL-BO-23M.webp"],
+    photos: ["SYL-BO-23/SYL-BO-23C.webp", "SYL-BO-23/SYL-BO-23L.webp", "SYL-BO-23/SYL-BO-23M.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1302,7 +1302,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-24/SYL-BO-24A.webp", "SYL-BO-24/SYL-BO-24B.webp", "SYL-BO-24/SYL-BO-24C.webp", "SYL-BO-24/SYL-BO-24D.webp", "SYL-BO-24/SYL-BO-24E.webp", "SYL-BO-24/SYL-BO-24F.webp", "SYL-BO-24/SYL-BO-24G.webp", "SYL-BO-24/SYL-BO-24H.webp", "SYL-BO-24/SYL-BO-24I.webp", "SYL-BO-24/SYL-BO-24K.webp", "SYL-BO-24/SYL-BO-24L.webp", "SYL-BO-24/SYL-BO-24M.webp", "SYL-BO-24/SYL-BO-24N.webp"],
+    photos: ["SYL-BO-24/SYL-BO-24A.webp", "SYL-BO-24/SYL-BO-24G.webp", "SYL-BO-24/SYL-BO-24I.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1312,7 +1312,7 @@ var BIJOUX = [
     prix: 19,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-BO-25/SYL-BO-25A.webp", "SYL-BO-25/SYL-BO-25B.webp", "SYL-BO-25/SYL-BO-25C.webp", "SYL-BO-25/SYL-BO-25D.webp", "SYL-BO-25/SYL-BO-25E.webp", "SYL-BO-25/SYL-BO-25F.webp", "SYL-BO-25/SYL-BO-25G.webp", "SYL-BO-25/SYL-BO-25H.webp", "SYL-BO-25/SYL-BO-25I.webp", "SYL-BO-25/SYL-BO-25J.webp", "SYL-BO-25/SYL-BO-25K.webp", "SYL-BO-25/SYL-BO-25M.webp", "SYL-BO-25/SYL-BO-25N.webp", "SYL-BO-25/SYL-BO-25O.webp", "SYL-BO-25/SYL-BO-25P.webp", "SYL-BO-25/SYL-BO-25Q.webp"],
+    photos: ["SYL-BO-25/SYL-BO-25G.webp", "SYL-BO-25/SYL-BO-25H.webp", "SYL-BO-25/SYL-BO-25J.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1321,7 +1321,7 @@ var BIJOUX = [
     type: 'colliers',
     prix: 25,
     stock: 1,
-    photos: ["SYL-COL-01/SYL-COL-01A.webp", "SYL-COL-01/SYL-COL-01B.webp", "SYL-COL-01/SYL-COL-01C.webp", "SYL-COL-01/SYL-COL-01D.webp", "SYL-COL-01/SYL-COL-01E.webp"],
+    photos: ["SYL-COL-01/SYL-COL-01B.webp", "SYL-COL-01/SYL-COL-01E.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1349,7 +1349,7 @@ var BIJOUX = [
     prix: 29,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-COL-04/SYL-COL-04A.webp", "SYL-COL-04/SYL-COL-04B.webp", "SYL-COL-04/SYL-COL-04C.webp", "SYL-COL-04/SYL-COL-04D.webp", "SYL-COL-04/SYL-COL-04E.webp", "SYL-COL-04/SYL-COL-04F.webp", "SYL-COL-04/SYL-COL-04G.webp", "SYL-COL-04/SYL-COL-04H.webp", "SYL-COL-04/SYL-COL-04I.webp", "SYL-COL-04/SYL-COL-04N.webp", "SYL-COL-04/SYL-COL-04O.webp", "SYL-COL-04/SYL-COL-04P.webp"],
+    photos: ["SYL-COL-04/SYL-COL-04D.webp", "SYL-COL-04/SYL-COL-04G.webp", "SYL-COL-04/SYL-COL-04I.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1359,7 +1359,7 @@ var BIJOUX = [
     prix: 29,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-COL-05/SYL-COL-05A.webp", "SYL-COL-05/SYL-COL-05B.webp", "SYL-COL-05/SYL-COL-05C.webp", "SYL-COL-05/SYL-COL-05D.webp", "SYL-COL-05/SYL-COL-05E.webp", "SYL-COL-05/SYL-COL-05F.webp", "SYL-COL-05/SYL-COL-05G.webp", "SYL-COL-05/SYL-COL-05H.webp", "SYL-COL-05/SYL-COL-05L.webp", "SYL-COL-05/SYL-COL-05M.webp", "SYL-COL-05/SYL-COL-05N.webp", "SYL-COL-05/SYL-COL-05O.webp"],
+    photos: ["SYL-COL-05/SYL-COL-05C.webp", "SYL-COL-05/SYL-COL-05F.webp", "SYL-COL-05/SYL-COL-05H.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1369,7 +1369,7 @@ var BIJOUX = [
     prix: 29,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-COL-06/SYL-COL-06A.webp", "SYL-COL-06/SYL-COL-06B.webp", "SYL-COL-06/SYL-COL-06C.webp", "SYL-COL-06/SYL-COL-06D.webp", "SYL-COL-06/SYL-COL-06E.webp", "SYL-COL-06/SYL-COL-06F.webp", "SYL-COL-06/SYL-COL-06G.webp", "SYL-COL-06/SYL-COL-06H.webp", "SYL-COL-06/SYL-COL-06J.webp", "SYL-COL-06/SYL-COL-06K.webp", "SYL-COL-06/SYL-COL-06L.webp", "SYL-COL-06/SYL-COL-06M.webp", "SYL-COL-06/SYL-COL-06N.webp", "SYL-COL-06/SYL-COL-06O.webp"],
+    photos: ["SYL-COL-06/SYL-COL-06C.webp", "SYL-COL-06/SYL-COL-06F.webp", "SYL-COL-06/SYL-COL-06H.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1379,7 +1379,7 @@ var BIJOUX = [
     prix: 29,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-COL-07/SYL-COL-07A.webp", "SYL-COL-07/SYL-COL-07B.webp", "SYL-COL-07/SYL-COL-07C.webp", "SYL-COL-07/SYL-COL-07D.webp", "SYL-COL-07/SYL-COL-07E.webp", "SYL-COL-07/SYL-COL-07F.webp", "SYL-COL-07/SYL-COL-07G.webp", "SYL-COL-07/SYL-COL-07L.webp", "SYL-COL-07/SYL-COL-07M.webp", "SYL-COL-07/SYL-COL-07N.webp"],
+    photos: ["SYL-COL-07/SYL-COL-07A.webp", "SYL-COL-07/SYL-COL-07F.webp", "SYL-COL-07/SYL-COL-07N.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1389,7 +1389,7 @@ var BIJOUX = [
     prix: 29,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-COL-08/SYL-COL-08A.webp", "SYL-COL-08/SYL-COL-08B.webp", "SYL-COL-08/SYL-COL-08C.webp", "SYL-COL-08/SYL-COL-08D.webp", "SYL-COL-08/SYL-COL-08E.webp"],
+    photos: ["SYL-COL-08/SYL-COL-08B.webp", "SYL-COL-08/SYL-COL-08C.webp", "SYL-COL-08/SYL-COL-08D.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1399,7 +1399,7 @@ var BIJOUX = [
     prix: 29,
     stock: 1,
     matiere: ["Base imitation cuir"],
-    photos: ["SYL-COL-09/SYL-COL-09C.webp", "SYL-COL-09/SYL-COL-09D.webp", "SYL-COL-09/SYL-COL-09E.webp", "SYL-COL-09/SYL-COL-09F.webp"],
+    photos: ["SYL-COL-09/SYL-COL-09E.webp", "SYL-COL-09/SYL-COL-09C.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   },
   {
@@ -1408,7 +1408,7 @@ var BIJOUX = [
     type: 'porte-cles',
     prix: 12,
     stock: 1,
-    photos: ["SYL-PC-01/SYL-PC-01A.webp", "SYL-PC-01/SYL-PC-01B.webp", "SYL-PC-01/SYL-PC-01C.webp", "SYL-PC-01/SYL-PC-01D.webp", "SYL-PC-01/SYL-PC-01E.webp", "SYL-PC-01/SYL-PC-01F.webp"],
+    photos: ["SYL-PC-01/SYL-PC-01C.webp", "SYL-PC-01/SYL-PC-01E.webp"],
     description: "Un bijou poétique d'inspiration végétale et naturelle aux nuances vertes et terreuses, rappelant la magie des forêts enchantées de Sylvaë."
   }
 ];
