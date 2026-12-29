@@ -7,6 +7,7 @@
   <title>Politique de confidentialité - Elfe et des Merveilles</title>
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
+  <script src="menu.js" defer></script>
 </head>
 
 <body>
@@ -44,72 +45,7 @@
         </li>
       </ul>
     </div>
-    <nav>
-      <ul>
-        <li>
-          <details name="menu">
-            <summary class="bouton">Accueil</summary>
-            <ul class="sous-menu">
-              <li><a href="index.html">Accueil</a></li>
-              <li><a href="index.html#univers">Mon univers</a></li>
-              <li><a href="index.html#fees">Les ateliers des fées</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="menu">
-            <summary class="bouton">Bijoux</summary>
-            <ul class="sous-menu double">
-              <li class="colonne">
-                <p class="menu-titre">Par type</p>
-                <ul>
-                  <li><a href="bijoux.html">Tous les bijoux</a></li>
-                  <li><a href="bijoux.html#colliers">Colliers</a></li>
-                  <li><a href="bijoux.html#boucles-d-oreilles">Boucles d'oreilles</a></li>
-                  <li><a href="bijoux.html#porte-cles">Porte-clés</a></li>
-                  <li><a href="bijoux.html#marque-pages">Marque-pages</a></li>
-                </ul>
-              </li>
-              <li class="separateur" aria-hidden="true"></li>
-              <li class="colonne">
-                <p class="menu-titre">Par fée</p>
-                <ul>
-                  <li><a href="bijoux.html#pyrelia">Pyrélia · Feu</a></li>
-                  <li><a href="bijoux.html#azurine">Azurine · Eau</a></li>
-                  <li><a href="bijoux.html#sylvae">Sylvaë · Nature</a></li>
-                  <li><a href="bijoux.html#aurelya">Aurélya · Air</a></li>
-                  <li><a href="bijoux.html#noctelya">Noctelya · Ombre</a></li>
-                </ul>
-              </li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="menu">
-            <summary class="bouton">Cartes</summary>
-            <ul class="sous-menu">
-              <li><a href="cartes.html">Toutes les cartes</a></li>
-              <li><a href="cartes.html#anniversaire">Anniversaire</a></li>
-              <li><a href="cartes.html#fete-des-meres">Fête des Mères</a></li>
-              <li><a href="cartes.html#naissance">Naissance</a></li>
-              <li><a href="cartes.html#noel">Noël</a></li>
-              <li><a href="cartes.html#nouvel-an">Nouvel An</a></li>
-              <li><a href="cartes.html#saint-valentin">Saint-Valentin</a></li>
-            </ul>
-          </details>
-        </li>
-        <li>
-          <details name="menu">
-            <summary class="bouton">Objets personnalisés</summary>
-            <ul class="sous-menu">
-              <li><a href="objet-perso.html">Tous les objets</a></li>
-              <li><a href="objet-perso.html#stickers">Stickers</a></li>
-              <li><a href="objet-perso.html#mugs">Mugs</a></li>
-            </ul>
-          </details>
-        </li>
-      </ul>
-    </nav>
+    <nav id="menu"></nav>
   </header>
 
   <main class="page-legale">
