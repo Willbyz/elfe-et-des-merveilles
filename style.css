@@ -178,6 +178,15 @@ header nav .bouton.actif {
   color: var(--texte);
 }
 
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("img/etoiles.svg") no-repeat;
+  pointer-events: none;
+  z-index: -1;
+}
+
 /*#endregion*/
 
 /*#region Réseaux sociaux (en-tête)*/
