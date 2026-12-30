@@ -468,7 +468,7 @@ nav .sous-menu.double .colonne {
 @media (max-width: 600px) {
   .cadre-fleuri {
     --u: 0.5px;
-    padding: 36px 24px;
+    padding: 36px 18px;
   }
 }
 /*#endregion*/
