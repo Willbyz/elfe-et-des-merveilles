@@ -409,55 +409,68 @@ nav .sous-menu.double .colonne {
 
 /*#endregion*/
 
-/*#region Cadre arabesque (texte au centre, ornements sur les côtés)*/
-.texte-deco {
-  display: grid;
-  grid-template-columns: 240px 1fr 240px;
-  align-items: center;
-  margin-bottom: 30px;
+/*#region Cadre fleuri*/
+.cadre-fleuri {
+  --u: 1px; /* échelle du cadre */
+  position: relative;
+  margin: 3rem 0;
+  padding: calc(64 * var(--u)) calc(56 * var(--u));
+  background:
+    url("img/cadre-coin-hg.svg") top left,
+    url("img/cadre-coin-hd.svg") top right,
+    url("img/cadre-coin-bg.svg") bottom left,
+    url("img/cadre-coin-bd.svg") bottom right;
+  background-size: calc(190 * var(--u)) calc(190 * var(--u));
+  background-repeat: no-repeat;
 }
 
-/* bandes du haut et du bas : l'arabesque de l'en-tête */
-.texte-deco::before,
-.texte-deco::after {
+.cadre-fleuri::before,
+.cadre-fleuri::after {
   content: "";
-  grid-column: 1 / -1;
-  height: 60px;
-  background: url("img/arabesque.svg") center / auto 100% repeat-x;
+  position: absolute;
+  pointer-events: none;
 }
 
-.texte-deco::after {
-  transform: scaleY(-1);
+/* bordures du haut et du bas */
+.cadre-fleuri::before {
+  inset: 0 calc(140 * var(--u));
+  background:
+    url("img/cadre-bord-haut.svg") top left,
+    url("img/cadre-bord-bas.svg") bottom left;
+  background-size: calc(480 * var(--u)) calc(40 * var(--u));
+  background-repeat: round no-repeat;
+}
+
+/* bordures de gauche et de droite */
+.cadre-fleuri::after {
+  inset: calc(140 * var(--u)) 0;
+  background:
+    url("img/cadre-bord-gauche.svg") top left,
+    url("img/cadre-bord-droite.svg") top right;
+  background-size: calc(40 * var(--u)) calc(480 * var(--u));
+  background-repeat: no-repeat round;
+}
+
+/* pas de vide en trop en haut et en bas du cadre */
+.cadre-fleuri > :first-child { margin-top: 0; }
+.cadre-fleuri > :last-child { margin-bottom: 0; }
+
+.texte-deco {
+  margin-bottom: 30px;
 }
 
 .texte-deco-texte {
   max-width: 75ch;
   margin: 0 auto;
-  padding: 1rem 0;
-  text-align: left;
 }
 
-.deco-cote {
-  align-self: stretch;
-  min-height: 440px;
-  background: url("img/arabesque-cote.svg") center / contain no-repeat;
-}
-
-.deco-cote.miroir {
-  transform: scaleX(-1);
-}
-
-/* petits écrans : seules les bandes haut et bas entourent le texte */
-@media (max-width: 900px) {
-  .texte-deco {
-    grid-template-columns: 1fr;
-  }
-
-  .deco-cote {
-    display: none;
+/* téléphone : cadre réduit de moitié */
+@media (max-width: 600px) {
+  .cadre-fleuri {
+    --u: 0.5px;
+    padding: 36px 24px;
   }
 }
-
 /*#endregion*/
 
 /*#region Ateliers des fées*/
