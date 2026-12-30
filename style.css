@@ -391,6 +391,12 @@ nav .sous-menu.double .colonne {
   flex: 1 1 300px;
 }
 
+.boutons-accueil {
+  display: flex;    /* les boutons deviennent des éléments flex, côte à côte */
+  flex-wrap: wrap;  /* le second passe à la ligne s'il manque de place */
+  gap: 12px;        /* espace entre eux, à côté comme en dessous */
+}
+
 /*#endregion*/
 
 /*#region Galerie*/
