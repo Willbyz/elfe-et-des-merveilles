@@ -28,7 +28,7 @@
 
 /*#region Base*/
 body {
-  font-family: Arial, sans-serif;
+  font-family: Georgia, serif;
   background-color: var(--fond);
   color: var(--texte);
   margin: 0;
@@ -49,6 +49,13 @@ section>h2 {
 h2 {
   font-size: 1.8rem;
   margin: 0 0 1rem;
+}
+
+h2,
+h3 {
+  font-family: "Quintessential", Georgia, serif;
+  font-weight: normal;
+  color: var(--lien-survol);
 }
 
 p {
@@ -474,7 +481,7 @@ nav .sous-menu.double .colonne {
 @media (max-width: 600px) {
   .cadre-fleuri {
     --u: 0.5px;
-    padding: 36px 18px;
+    padding: 36px 28px;
   }
 }
 /*#endregion*/
@@ -574,7 +581,7 @@ nav .sous-menu.double .colonne {
 
 .fee-aurelya  { 
   --accent: 
-  #9c5f2a; }
+  #855f00; }
 
 .fee-noctelya {
   --accent: #463a68;
@@ -696,7 +703,6 @@ nav .sous-menu.double .colonne {
   gap: 8px;
 }
 
-/* bouton de filtre : prend la couleur de la fée (variable --accent) */
 .chip {
   padding: 6px 14px;
   border: 2px solid var(--accent, var(--bouton-fond));
@@ -721,7 +727,6 @@ nav .sous-menu.double .colonne {
 .compteur,
 .aucun {
   max-width: none;
-  /* annule le "section>p" (75ch) pour que le texte soit bien centré */
   text-align: center;
 }
 
@@ -795,7 +800,6 @@ nav .sous-menu.double .colonne {
   line-height: 1.3;
 }
 
-/* pastille "3 photos" */
 .bijou-nb {
   position: absolute;
   top: 8px;
@@ -806,7 +810,6 @@ nav .sous-menu.double .colonne {
   font-size: 0.75rem;
 }
 
-/* description qui recouvre la photo au survol */
 .bijou-survol {
   position: absolute;
   inset: 0;
@@ -833,13 +836,11 @@ nav .sous-menu.double .colonne {
   }
 }
 
-/* écran tactile : pas de survol, la description est dans la fiche */
 @media (hover: none) {
   .bijou-survol {
     display: none;
   }
 }
-
 /*#endregion*/
 
 /*#region Fiche bijou (fenêtre)*/
@@ -1064,7 +1065,11 @@ footer a:hover {
   .diaporama img {
     aspect-ratio: 1 / 1;
   }
-}
+
+  .grille-bijoux {
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));   /* avant : repeat(2, 1fr) */
+    gap: 12px;
+  }
 
 /*#endregion*/
 
